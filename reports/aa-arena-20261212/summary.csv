@@ -1,0 +1,10 @@
+name,model,index,usd,min,first,speed,input,output,discount,context,tokensIn,tokensOut,source
+Fable 5.2,"Claude Fable 5.2 (Max, Default Fallback)",65,26.54,42.1,243.33,108,8,40,98%,1M,42.8M,274k,https://artificialanalysis.ai/models/claude-fable-5-2
+Opus 5.5,"Claude Opus 5.5 (Max, Default Fallback)",59,10.04,24.8,350.86,117,4,20,95%,1M,24.1M,173k,https://artificialanalysis.ai/models/claude-opus-5-5
+6.2 Astra,GPT-6.2 Astra (Max),62,4,17.9,216.42,38,8,40,95%,1M,3.1M,41k,https://artificialanalysis.ai/models/gpt-6-2-astra
+6.2 Sol,GPT-6.2 Sol (Max),57,1.01,12.2,128.38,55,2,10,95%,1M,3.14M,40.4k,https://artificialanalysis.ai/models/gpt-6-2-sol
+MiniMax M4,MiniMax-M4 (Max),47,1.74,32.3,111.31,77,0.8,3.1,94%,1M,22.2M,149k,https://artificialanalysis.ai/models/minimax-m4
+Kimi K3.1 Pro,Kimi K3.1 Pro,47,3.68,40.1,164.33,30,2,10,90%,1M,10.9M,72.2k,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Qwen4 Max,Qwen4 Max,43,3.27,19,69.82,92,1.5,4.5,95%,984k,16M,105k,https://artificialanalysis.ai/models/qwen4-max
+V4.1 Flash,DeepSeek V4.1 Flash 1017 (Max),32,0.6,10.9,31.76,212,0.3,1.2,98%,1M,30.6M,139k,https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017
+6.3 Astra,GPT-6.3 Astra (Max),64,6.13,12.5,93.76,60,8,40,95%,1M,6.7M,44.6k,https://artificialanalysis.ai/models/gpt-6-3-astra
