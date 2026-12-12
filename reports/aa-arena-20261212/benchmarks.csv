@@ -1,0 +1,10 @@
+name,model,AA-Briefcase v1.1,AA-Omniscience v1.1 Accuracy,AA-Omniscience v1.1 Non-Hallucination Rate,AutomationBench-AA,CritPt v2 (Hard Subset),FrontierCode-AA 2.0,GDP.pdf,HLE-Diamond,Terminal-Bench 4.1,Terminal-Bench-Science 0.1,source
+Fable 5.2,"Claude Fable 5.2 (Max, Default Fallback)",1776,79.13,40.73,76.4,76.5,48.8,24.2,80.2,61.6,73.3,https://artificialanalysis.ai/models/claude-fable-5-2
+Opus 5.5,"Claude Opus 5.5 (Max, Default Fallback)",1791,65.5,49.66,69.5,68,46.9,26.2,67.9,59.1,59,https://artificialanalysis.ai/models/claude-opus-5-5
+6.2 Astra,GPT-6.2 Astra (Max),1637,68.57,40.93,77.2,71.5,45.4,29.8,72.2,64.6,78.1,https://artificialanalysis.ai/models/gpt-6-2-astra
+6.2 Sol,GPT-6.2 Sol (Max),1608,61.63,44.57,71.3,62.5,44.4,30,64,60.1,67.6,https://artificialanalysis.ai/models/gpt-6-2-sol
+MiniMax M4,MiniMax-M4 (Max),1627,40.97,58.39,70.6,49,32.9,27.4,43.7,56.1,43.3,https://artificialanalysis.ai/models/minimax-m4
+Kimi K3.1 Pro,Kimi K3.1 Pro,1664,48.93,62.66,73.3,49.5,25.5,31.4,37.3,68.2,34.3,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Qwen4 Max,Qwen4 Max,1679,43.7,71.58,72.6,43,26.5,26.2,44.9,47.5,23.3,https://artificialanalysis.ai/models/qwen4-max
+V4.1 Flash,DeepSeek V4.1 Flash 1017 (Max),1570,39.6,35.93,66.6,25,28.2,17.2,25.3,32.3,12.9,https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017
+6.3 Astra,GPT-6.3 Astra (Persistent),1737,66.23,33.66,74.8,71.5,48.1,32,74.6,63.6,79,https://artificialanalysis.ai/models/gpt-6-3-astra
