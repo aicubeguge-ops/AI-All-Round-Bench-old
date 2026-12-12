@@ -1,0 +1,49 @@
+name,model,board,date,rank,total,spread,score,pm,samples,usd,min,source
+Fable 5.2,Claude Fable 5.2 (Max),agent,"Dec 9, 2026",1,75,1 – 1,1433,32,12785,12.06,26.8,https://arena.ai/leaderboard/agent/models/claude-fable-5.2-max-n8f7
+Fable 5.2,Claude Fable 5.2 (Max),code,"Dec 9, 2026",1,75,1 – 2,1457,47,4171,23.46,48.3,https://arena.ai/leaderboard/agent/code/models/claude-fable-5.2-max-n8f7
+Fable 5.2,Claude Fable 5.2 (Max),work,"Dec 9, 2026",1,75,1 – 1,1424,38,8281,14.92,32.4,https://arena.ai/leaderboard/agent/work/models/claude-fable-5.2-max-n8f7
+Fable 5.2,Claude Fable 5.2 (Max),multimodal,"Dec 9, 2026",1,74,1 – 1,1449,37,7304,18.97,42.8,https://arena.ai/leaderboard/agent/multimodal/models/claude-fable-5.2-max-n8f7
+Fable 5.2,Claude Fable 5.2 (Max),chat,"Dec 9, 2026",1,75,1 – 6,1394,65,3786,7.23,14.3,https://arena.ai/leaderboard/agent/chat/models/claude-fable-5.2-max-n8f7
+Fable 5.2,Claude Fable 5.2 (xHigh),web,"Dec 10, 2026",2,169,1 – 2,1815,13,3113,12.06,,https://arena.ai/leaderboard/code/webdev/models/claude-fable-5.2-xhigh-dum1
+Opus 5.5,Claude Opus 5.5 (Max),agent,"Dec 9, 2026",2,75,2 – 2,1361,27,10621,8.08,21.2,https://arena.ai/leaderboard/agent/models/claude-opus-5.5-max-5ba8
+Opus 5.5,Claude Opus 5.5 (Max),code,"Dec 9, 2026",2,75,1 – 3,1392,38,3774,16.33,38.5,https://arena.ai/leaderboard/agent/code/models/claude-opus-5.5-max-5ba8
+Opus 5.5,Claude Opus 5.5 (Max),work,"Dec 9, 2026",2,75,2 – 5,1339,32,6812,10.2,26,https://arena.ai/leaderboard/agent/work/models/claude-opus-5.5-max-5ba8
+Opus 5.5,Claude Opus 5.5 (Max),multimodal,"Dec 9, 2026",2,74,2 – 3,1378,33,4536,12.42,33.5,https://arena.ai/leaderboard/agent/multimodal/models/claude-opus-5.5-max-5ba8
+Opus 5.5,Claude Opus 5.5 (Max),chat,"Dec 9, 2026",2,75,1 – 7,1369,60,3029,4.59,11.8,https://arena.ai/leaderboard/agent/chat/models/claude-opus-5.5-max-5ba8
+Opus 5.5,Claude Opus 5.5 (Max),web,"Dec 10, 2026",1,169,1 – 2,1817,10,6167,8.94,,https://arena.ai/leaderboard/code/webdev/models/claude-opus-5.5-max-7pga
+6.2 Astra,GPT-6.2 Astra (Max),agent,"Dec 9, 2026",12,75,6 – 18,1232,27,10832,3.89,13.1,https://arena.ai/leaderboard/agent/models/gpt-6.2-astra-max-hwhs
+6.2 Astra,GPT-6.2 Astra (Max),code,"Dec 9, 2026",12,75,5 – 21,1247,39,4022,6.47,20.7,https://arena.ai/leaderboard/agent/code/models/gpt-6.2-astra-max-hwhs
+6.2 Astra,GPT-6.2 Astra (Max),work,"Dec 9, 2026",14,75,7 – 21,1214,30,7121,4.74,15.1,https://arena.ai/leaderboard/agent/work/models/gpt-6.2-astra-max-hwhs
+6.2 Astra,GPT-6.2 Astra (Max),multimodal,"Dec 9, 2026",12,74,6 – 20,1239,32,6446,5.49,17.9,https://arena.ai/leaderboard/agent/multimodal/models/gpt-6.2-astra-max-hwhs
+6.2 Astra,GPT-6.2 Astra (Max),chat,"Dec 9, 2026",12,75,4 – 24,1209,57,3286,2.66,8.3,https://arena.ai/leaderboard/agent/chat/models/gpt-6.2-astra-max-hwhs
+6.2 Astra,GPT-6.2 Astra (Max),web,"Dec 10, 2026",3,169,3 – 8,1772,11,3787,5.42,,https://arena.ai/leaderboard/code/webdev/models/gpt-6.2-astra-max-fvbt
+6.2 Sol,GPT-6.2 Sol (Max),agent,"Dec 9, 2026",21,75,13 – 27,1179,37,9995,1.17,9.1,https://arena.ai/leaderboard/agent/models/gpt-6.2-sol-max-i7fj
+6.2 Sol,GPT-6.2 Sol (Max),code,"Dec 9, 2026",16,75,6 – 29,1221,52,3647,1.93,15.6,https://arena.ai/leaderboard/agent/code/models/gpt-6.2-sol-max-i7fj
+6.2 Sol,GPT-6.2 Sol (Max),work,"Dec 9, 2026",19,75,9 – 31,1182,45,6552,1.39,11.1,https://arena.ai/leaderboard/agent/work/models/gpt-6.2-sol-max-i7fj
+6.2 Sol,GPT-6.2 Sol (Max),multimodal,"Dec 9, 2026",20,74,11 – 36,1184,46,5855,1.57,12.6,https://arena.ai/leaderboard/agent/multimodal/models/gpt-6.2-sol-max-i7fj
+6.2 Sol,GPT-6.2 Sol (Max),chat,"Dec 9, 2026",26,75,9 – 54,1124,75,3155,0.81,5.3,https://arena.ai/leaderboard/agent/chat/models/gpt-6.2-sol-max-i7fj
+6.2 Sol,GPT-6.2 Sol (Max),web,"Dec 10, 2026",8,169,3 – 13,1753,11,3830,1.48,,https://arena.ai/leaderboard/code/webdev/models/gpt-6.2-sol-max-wxno
+MiniMax M4,MiniMax-M4,agent,"Dec 9, 2026",14,75,8 – 21,1211,33,15183,0.66,10.9,https://arena.ai/leaderboard/agent/models/minimax-m4-mzi8
+MiniMax M4,MiniMax-M4,code,"Dec 9, 2026",10,75,3 – 21,1256,49,5236,1.28,21.6,https://arena.ai/leaderboard/agent/code/models/minimax-m4-mzi8
+MiniMax M4,MiniMax-M4,work,"Dec 9, 2026",12,75,6 – 24,1216,41,9534,0.76,13.4,https://arena.ai/leaderboard/agent/work/models/minimax-m4-mzi8
+MiniMax M4,MiniMax-M4,multimodal,"Dec 9, 2026",14,74,7 – 24,1222,39,8735,1.1,19.8,https://arena.ai/leaderboard/agent/multimodal/models/minimax-m4-mzi8
+MiniMax M4,MiniMax-M4,chat,"Dec 9, 2026",17,75,7 – 39,1159,65,4497,0.41,6,https://arena.ai/leaderboard/agent/chat/models/minimax-m4-mzi8
+MiniMax M4,MiniMax-M4,web,"Dec 10, 2026",12,169,8 – 14,1732,13,2459,1.05,,https://arena.ai/leaderboard/code/webdev/models/minimax-m4-mzi8
+Kimi K3.1 Pro,Kimi K3.1 Pro (Max),agent,"Dec 9, 2026",25,75,18 – 28,1155,14,21693,1.51,9.1,https://arena.ai/leaderboard/agent/models/kimi-k3.1-pro-max-0s1y
+Kimi K3.1 Pro,Kimi K3.1 Pro (Max),code,"Dec 9, 2026",24,75,15 – 29,1181,20,8198,3.36,17.1,https://arena.ai/leaderboard/agent/code/models/kimi-k3.1-pro-max-0s1y
+Kimi K3.1 Pro,Kimi K3.1 Pro (Max),work,"Dec 9, 2026",24,75,16 – 29,1159,16,14109,2.1,11.9,https://arena.ai/leaderboard/agent/work/models/kimi-k3.1-pro-max-0s1y
+Kimi K3.1 Pro,Kimi K3.1 Pro (Max),multimodal,"Dec 9, 2026",26,74,17 – 30,1165,16,12850,2.9,15.9,https://arena.ai/leaderboard/agent/multimodal/models/kimi-k3.1-pro-max-0s1y
+Kimi K3.1 Pro,Kimi K3.1 Pro (Max),chat,"Dec 9, 2026",27,75,17 – 43,1111,28,6377,0.87,5.1,https://arena.ai/leaderboard/agent/chat/models/kimi-k3.1-pro-max-0s1y
+Kimi K3.1 Pro,Kimi K3.1 Pro (Max),web,"Dec 10, 2026",21,169,17 – 24,1681,8,7509,1.12,,https://arena.ai/leaderboard/code/webdev/models/kimi-k3.1-pro-max-0s1y
+Qwen4 Max,Qwen4-Max (xHigh),agent,"Dec 9, 2026",23,75,18 – 27,1159,17,14934,1.91,19.1,https://arena.ai/leaderboard/agent/models/qwen4-max-xhigh-lm5r
+Qwen4 Max,Qwen4-Max (xHigh),code,"Dec 9, 2026",27,75,20 – 36,1156,26,5116,3.88,31.8,https://arena.ai/leaderboard/agent/code/models/qwen4-max-xhigh-lm5r
+Qwen4 Max,Qwen4-Max (xHigh),work,"Dec 9, 2026",23,75,15 – 30,1161,20,9093,2.49,23.7,https://arena.ai/leaderboard/agent/work/models/qwen4-max-xhigh-lm5r
+Qwen4 Max,Qwen4-Max (xHigh),multimodal,"Dec 9, 2026",21,74,14 – 29,1182,21,7477,4.43,28.8,https://arena.ai/leaderboard/agent/multimodal/models/qwen4-max-xhigh-lm5r
+Qwen4 Max,Qwen4-Max (xHigh),chat,"Dec 9, 2026",22,75,11 – 34,1138,36,4462,1.09,9.8,https://arena.ai/leaderboard/agent/chat/models/qwen4-max-xhigh-lm5r
+Qwen4 Max,Qwen4-Max (xHigh),web,"Dec 10, 2026",11,169,6 – 14,1741,13,2481,1.76,,https://arena.ai/leaderboard/code/webdev/models/qwen4-max-xhigh-lm5r
+V4.1 Flash,DeepSeek-V4.1-Flash-20261017 (Max),agent,"Dec 9, 2026",40,75,28 – 46,1098,5,132540,0.18,8.9,https://arena.ai/leaderboard/agent/models/deepseek-v4.1-flash-20261017-max-wzul
+V4.1 Flash,DeepSeek-V4.1-Flash-20261017 (Max),code,"Dec 9, 2026",35,75,28 – 46,1118,7,52198,0.24,15,https://arena.ai/leaderboard/agent/code/models/deepseek-v4.1-flash-20261017-max-wzul
+V4.1 Flash,DeepSeek-V4.1-Flash-20261017 (Max),work,"Dec 9, 2026",37,75,27 – 48,1103,6,87266,0.17,11,https://arena.ai/leaderboard/agent/work/models/deepseek-v4.1-flash-20261017-max-wzul
+V4.1 Flash,DeepSeek-V4.1-Flash-20261017 (Max),multimodal,"Dec 9, 2026",41,74,28 – 47,1101,7,74950,0.19,13.9,https://arena.ai/leaderboard/agent/multimodal/models/deepseek-v4.1-flash-20261017-max-wzul
+V4.1 Flash,DeepSeek-V4.1-Flash-20261017 (Max),chat,"Dec 9, 2026",35,75,26 – 52,1075,11,38430,0.12,4.5,https://arena.ai/leaderboard/agent/chat/models/deepseek-v4.1-flash-20261017-max-wzul
+V4.1 Flash,DeepSeek-V4.1-Flash-20261017 (Max),web,"Dec 10, 2026",26,169,24 – 31,1657,6,23114,0.11,,https://arena.ai/leaderboard/code/webdev/models/deepseek-v4.1-flash-20261017-max-wzul
